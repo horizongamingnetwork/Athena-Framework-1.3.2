@@ -1,0 +1,7 @@
+# Ignore project config json files
+package.json
+.eslintrc.json
+gulp-config.template.json
+
+# Ignore vendor files
+src/js/bootstrap/*

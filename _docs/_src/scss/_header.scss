@@ -1,0 +1,5 @@
+.header {
+  @include gradient-directional($gray-darkest, $gray-darker, 165deg);
+  padding: 4rem 0;
+}
+
